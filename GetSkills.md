@@ -3,7 +3,7 @@
 Outside of college, there are several _schools_ that are popping up to bootstrap people into a career in Software. These are some of those.
 
 * [Viking Code School](https://www.vikingcodeschool.com/) - 16 week intensive program for _free_, but when you get a job, you pay 18% of your first year's wages to the school as tuition
-* 
+* [DevCodeCamp](http://devcodecamp.com/)
 
 # Free Education
 
