@@ -44,3 +44,12 @@ Learning to program isn't simply about the mere syntax and grammar of languages,
 * Dreaming in Code, Scott Rosenberg
 * Hackers, heroes of the computer revolution
 
+# Sites
+
+* https://codeascraft.com/
+* https://hackerne.ws
+* https://reddit.com/r/programming
+* [This guy](https://randomascii.wordpress.com/) is serious, and very smart. I like to read his stuff here and there to get smarter.
+* [Phil Hack’s blog](http://haacked.com); creator of NuGet, .NET package manager
+* [The Daily WTF](http://thedailywtf.com/) = Don’t Do this stuff and it’s funny
+* Pay attention to things like CppCon, MS Build, MS Going Native, Google I/O conf, things like this keep you motivated, challenged, excited
