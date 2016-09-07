@@ -4,8 +4,13 @@ Outside of college, there are several _schools_ that are popping up to bootstrap
 
 * [Viking Code School](https://www.vikingcodeschool.com/) - 16 week intensive program for _free_, but when you get a job, you pay 18% of your first year's wages to the school as tuition
 * [DevCodeCamp](http://devcodecamp.com/)
+* [Hack Reactor](http://www.hackreactor.com/), the "harvard" of code schools
 
 # Free Education
+
+## Get Paid to Learn
+
+* [This guy](http://blog.idonethis.com/wistia-code-school/) tells you how to use Wistia to get a leg up
 
 ## General
 
