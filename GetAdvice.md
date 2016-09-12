@@ -1,5 +1,9 @@
 Learning to program isn't simply about the mere syntax and grammar of languages, nor is it strictly about learning discrete mathematics or performant algorithms. If you can't get the idea from your brain out the door in working fashion, you can't win at programming. Here's some good books, people of renown and blogs that help get you from coder to shipping programmer. 
 
+# Organizations
+
+* Microsoft is behind a big effort (no duh!) to get people programming. They are calling people to learn programming as a second language in the digital age. They've started this page: http://roadtripnation.com/roadtrip/code-trip.
+
 # People
 
 * Jeff Atwood, http://codinghorror.com
