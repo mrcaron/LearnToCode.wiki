@@ -9,6 +9,8 @@ Outside of college, there are several _schools_ that are popping up to bootstrap
 
 # Free Education
 
+There is a _TON_ of free resources out there to help you get started, including [this really motivated guy's advice](http://programming-motherfucker.com/become.html) on becoming a programmer.
+
 ## Get Paid to Learn
 
 * [This guy](http://blog.idonethis.com/wistia-code-school/) tells you how to use Wistia to get a leg up
