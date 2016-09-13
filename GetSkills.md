@@ -43,6 +43,10 @@ Outside of college, there are several _schools_ that are popping up to bootstrap
 ## Ruby
 * [Why's Poignant Guide](http://poignant.guide/)
 
+## C-Sharp
+* [Channel 9](http://channel9.msdn.com) has a great resource regarding [starting out in C#](https://channel9.msdn.com/Series/C-Sharp-Fundamentals-Development-for-Absolute-Beginners)
+* [Microsoft Virtual Academy](https://mva.microsoft.com) [course](https://mva.microsoft.com/en-US/training-courses/c-fundamentals-for-absolute-beginners-16169) on C#
+
 # Tools
 
 * Store your code
