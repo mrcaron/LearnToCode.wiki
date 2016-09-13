@@ -49,6 +49,7 @@ There is a _TON_ of free resources out there to help you get started, including 
 * [Channel 9](http://channel9.msdn.com) has a great resource regarding [starting out in C#](https://channel9.msdn.com/Series/C-Sharp-Fundamentals-Development-for-Absolute-Beginners)
 * [Microsoft Virtual Academy](https://mva.microsoft.com) [course](https://mva.microsoft.com/en-US/training-courses/c-fundamentals-for-absolute-beginners-16169) on C#
 * [Code mentor's C# page](https://www.codementor.io/c_sharp)
+* [Learn-CS.org](http://www.learncs.org/)
 
 # Tools
 
