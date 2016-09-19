@@ -59,6 +59,7 @@ There is a _TON_ of free resources out there to help you get started, including 
 * Edit, Build, Run your code
   * [Codenvy](https://codenvy.com/)
   * [HyperDev - build full stack apps in your browser](https://hyperdev.com/about/?utm_campaign=HyperDev+LearnNode&utm_medium=cpm&utm_source=landingPage&utm_content=text-link)
+  * [Nitrous](https://www.nitrous.io/) - Build your app in a browser
 
 # Advice
 * Learning to code is one thing, but being ready for a career in Software Development is another ([article](http://lifehacker.com/why-learning-to-code-is-so-hard-and-what-you-can-do-ab-1685229278))
