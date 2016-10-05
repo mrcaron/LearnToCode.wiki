@@ -17,6 +17,8 @@ There is a _TON_ of free resources out there to help you get started, including 
   * Consistently high rated
   * Essentially teaches through the book, _[Practical Programming](https://www.amazon.ca/Practical-Programming-Introduction-Computer-Science/dp/1937785459)_
 
+The above was referenced from [Free Code Camp's article](https://medium.freecodecamp.com/if-you-want-to-learn-data-science-start-with-one-of-these-programming-classes-fb694ffe780c#.pjkrmadwx) on data science classes.
+
 ## Get Paid to Learn
 
 * [This guy](http://blog.idonethis.com/wistia-code-school/) tells you how to use Wistia to get a leg up
