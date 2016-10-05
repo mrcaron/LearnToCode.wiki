@@ -11,7 +11,8 @@ Outside of college, there are several _schools_ that are popping up to bootstrap
 
 There is a _TON_ of free resources out there to help you get started, including [this really motivated guy's advice](http://programming-motherfucker.com/become.html) on becoming a programmer.
 
-* Coursera's _[Learn to Program: The Fundamentals](https://www.coursera.org/learn/learn-to-program?siteID=SAyYsTvLiGQ-_iJ95TT.2yy9jHDiAe9BUA&utm_content=10&utm_medium=partners&utm_source=linkshare&utm_campaign=SAyYsTvLiGQ)_ and [Crafting Quality Code](https://www.coursera.org/learn/program-code?siteID=SAyYsTvLiGQ-fkgb9u616aNQgXfO3vgTCQ&utm_content=10&utm_medium=partners&utm_source=linkshare&utm_campaign=SAyYsTvLiGQ)
+* Coursera's _[Learn to Program: The Fundamentals](https://www.coursera.org/learn/learn-to-program?siteID=SAyYsTvLiGQ-_iJ95TT.2yy9jHDiAe9BUA&utm_content=10&utm_medium=partners&utm_source=linkshare&utm_campaign=SAyYsTvLiGQ)_ and _[Crafting Quality Code](https://www.coursera.org/learn/program-code?siteID=SAyYsTvLiGQ-fkgb9u616aNQgXfO3vgTCQ&utm_content=10&utm_medium=partners&utm_source=linkshare&utm_campaign=SAyYsTvLiGQ)_
+  * Python focused
   * Taught by University of Toronto, one of the best CS schools out there
   * Consistently high rated
   * Essentially teaches through the book, _[Practical Programming](https://www.amazon.ca/Practical-Programming-Introduction-Computer-Science/dp/1937785459)_
