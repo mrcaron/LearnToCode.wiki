@@ -4,6 +4,10 @@ Learning to program isn't simply about the mere syntax and grammar of languages,
 
 * Microsoft is behind a big effort (no duh!) to get people programming. They are calling people to learn programming as a second language in the digital age. They've started this page: http://roadtripnation.com/roadtrip/code-trip.
 
+# Success Stories
+
+* [How I learned to code in my 30s](https://medium.com/udacity/how-i-learned-to-code-in-my-30s-61ad21180208)
+
 # People
 
 * Jeff Atwood, http://codinghorror.com
