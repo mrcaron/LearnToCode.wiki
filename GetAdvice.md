@@ -3,6 +3,7 @@ Learning to program isn't simply about the mere syntax and grammar of languages,
 # Organizations
 
 * Microsoft is behind a big effort (no duh!) to get people programming. They are calling people to learn programming as a second language in the digital age. They've started this page: http://roadtripnation.com/roadtrip/code-trip.
+* Hackerrank is an organization that is really interested in gathering stats about how people code, what they code, languages being coded in and then providing insight into that data. They put out [a report yearly](https://research.hackerrank.com/developer-skills/2018/) and it's full of useful direction as to where you should start and what's valuable.
 
 # Success Stories
 
