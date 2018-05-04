@@ -60,6 +60,10 @@ The above was referenced from [Free Code Camp's article](https://medium.freecode
 * [Learn-CS.org](http://www.learncs.org/)
 * [SoloLearn's CS site](http://www.sololearn.com/Course/CSharp/)
 
+## C
+
+* [C-Primer](https://www.enlightenment.org/docs/c/start)
+
 # Tools
 
 * Store your code
